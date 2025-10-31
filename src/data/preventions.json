@@ -1,0 +1,22 @@
+{
+  "preventions": [
+    {
+      "id": 1,
+      "title": "Sécurité en ligne",
+      "shortDesc": "Protégez vos données personnelles",
+      "fullDesc": "La sécurité en ligne est cruciale. Utilisez des mots de passe forts, activez l'authentification à deux facteurs, ne partagez jamais vos informations sensibles et méfiez-vous des emails suspects."
+    },
+    {
+      "id": 2,
+      "title": "Santé Mentale",
+      "shortDesc": "Prenez soin de votre bien-être mental",
+      "fullDesc": "Maintenez un équilibre vie professionnelle/personnelle, pratiquez la méditation, faites de l'exercice régulièrement et n'hésitez pas à demander de l'aide si nécessaire."
+    },
+    {
+      "id": 3,
+      "title": "Prévention Santé",
+      "shortDesc": "Adoptez de bonnes habitudes",
+      "fullDesc": "Faites des check-ups réguliers, mangez équilibré, dormez suffisamment et restez actif physiquement pour maintenir une bonne santé."
+    }
+  ]
+}
